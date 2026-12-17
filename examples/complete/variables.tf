@@ -1,7 +1,7 @@
 variable "aws_region" {
   description = "The AWS region to deploy resources."
   type        = string
-  default     = "us-west-1" # Modify based on your region
+  default     = "ca-central-1" # Modify based on your region
 }
 
 # variable "availability_zones" {
